@@ -1,0 +1,13 @@
+body{
+   background-image: url(waves.jpg); 
+}
+
+.hero-image{
+    background-image: url(texture2.jpg);
+    width: 100%;
+    
+}
+
+.box{
+    border-radius: 20px;
+}
